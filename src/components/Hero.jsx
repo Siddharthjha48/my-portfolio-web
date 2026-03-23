@@ -151,8 +151,9 @@ const Hero = () => {
               <span>GitHub</span>
             </a>
             <a 
-              href="/assets/sidfinalcv.pdf" 
+              href="https://drive.google.com/file/d/1KHoVseh6_IRUWtUZukxxQwq0bSEM_tcN/view?usp=sharing" 
               download="Siddharth_Jha_CV.pdf"
+              target='_blank'
               className="flex items-center gap-2 px-6 py-3 bg-white text-dark-bg font-medium rounded-lg hover:bg-white/90 transition-all group border border-white"
             >
               <Download className="w-5 h-5 transition-transform group-hover:-translate-y-1" />

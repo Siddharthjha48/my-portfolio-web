@@ -13,7 +13,7 @@ const Navbar = () => {
     );
   }, []);
 
-  const links = ['About', 'Skills', 'Projects', 'Experience'];
+  const links = ['About', 'Skills', 'Projects', 'Experience', 'Certifications'];
 
   return (
     <nav ref={navRef} className="fixed top-0 left-0 w-full z-50 transition-all duration-300">

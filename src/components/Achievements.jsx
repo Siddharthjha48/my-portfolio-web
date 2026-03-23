@@ -38,12 +38,6 @@ const Achievements = () => {
       subtitle: "Code-E-Haunt Hackathon",
       desc: "Led the 24-hour development to solve a high-impact technical challenge."
     },
-    {
-      icon: <BookOpen className="w-6 h-6 text-emerald-400" />,
-      title: "Advanced Certifications",
-      subtitle: "Google, Univ. of Colorado & CipherSchools",
-      desc: "Earned certifications in Full Stack Web Development, The Bits and Bytes of Computer Networking, and TCP/IP Advanced Topics."
-    }
   ];
 
   return (
